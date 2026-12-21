@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Habit Tracker</h1>
+      <p>สร้างนิสัยดี ๆ ในทุกวัน 🩵</p>
+    </header>
+
+    <section class="summary">
+      <h2>Today's Progress</h2>
+      <p>ทำสำเร็จ <span id="doneCount">0</span> / <span id="totalCount">0</span> กิจกรรม</p>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <p id="progressPercent">0%</p>
+    </section>
+
+    <section class="add-section">
+      <h2>เพิ่มกิจกรรมใหม่</h2>
+      <form id="habitForm">
+        <input
+          type="text"
+          id="habitInput"
+          placeholder="เช่น อ่านหนังสือ 30 นาที"
+        >
+        <button type="submit">+ เพิ่มกิจกรรม</button>
+      </form>
+      <p id="errorMsg"></p>
+    </section>
+
+    <section class="list-section">
+      <h2>My Habits</h2>
+      <ul id="habitList"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

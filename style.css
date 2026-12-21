@@ -1,0 +1,106 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef6ff;
+  color: #294766;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #3985d6;
+  font-size: 32px;
+}
+
+header p {
+  color: #7898b8;
+  margin-top: 8px;
+}
+
+section {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px #cbdff3;
+}
+
+h2 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  background: #e2efff;
+  height: 12px;
+  border-radius: 20px;
+  margin: 12px 0;
+  overflow: hidden;
+}
+
+#progressFill {
+  width: 0%;
+  height: 100%;
+  background: #58a5ed;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #c6ddf5;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+button {
+  background: #4c9be8;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #287dce;
+}
+
+#errorMsg {
+  color: #e45d70;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+ul {
+  list-style: none;
+}
+
+#habitList li {
+  padding: 12px;
+  background: #f0f7ff;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
